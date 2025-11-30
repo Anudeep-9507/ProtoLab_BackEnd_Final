@@ -7,7 +7,8 @@ import chatRoutes from './routers/chat.js';
 import authRoutes from './routers/auth.js';
 
 const app = express();
-const PORT = 8080;
+const PORT = process.env.PORT || 8080;
+
 
 
 // these are used when frontend is used with backend 
